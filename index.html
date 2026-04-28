@@ -1,0 +1,43 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Doto:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Tiny5&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div id="app">
+                <div class="container">
+                        <div>
+                            <h2 class="title">HOME</h2>
+                            <div id="hSDiv" class="scorebox">
+                                <h1 id="homescore">0</h1>
+                            </div>  
+                                <div class= "button-cont">
+                                    <button class="home-buttons" onclick="increment1h()"> +1 </button>
+                                    <button class="home-buttons" onclick="increment2h()"> +2 </button>
+                                    <button class="home-buttons" onclick="increment3h()"> +3 </button>
+                                </div>
+                        </div>
+                        
+                        <div>
+                            <h2 class="title">GUEST</h2>
+                            <div id="gSDiv" class="scorebox">
+                                <h1 id="guestscore"> 0 </h1>
+                            </div>
+                            <div class= "button-cont">
+                                <button class="guest-buttons" onclick="increment1g()"> +1 </button>
+                                <button class="guest-buttons" onclick="increment2g()"> +2 </button>
+                                <button class="guest-buttons" onclick="increment3g()"> +3 </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="new-game-div" class="container">
+                        <button class="new-game" onclick="zero()"> New Game </button>
+                    </div>
+                </div>
+            
+        
+        <script src="index.js"></script>
+    </body>
+</html>
